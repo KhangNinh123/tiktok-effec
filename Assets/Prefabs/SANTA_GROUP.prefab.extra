@@ -1,0 +1,219 @@
+[
+  {
+    "guid": {
+      "a": "4e0505c3-b91b-5b9e-2fd6-e9dc35219bb3",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "SANTA_GROUP",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "1.0.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "relatedResourceGuids": [
+      "ecc47d5f-121c-3a7d-9117-3d10078318f8",
+      "1abfefc6-96cf-f84f-1620-0bbfc5ef0530"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "3424884e-5019-81c0-2116-e02f637cb2ec",
+          "b": ""
+        },
+        "objGuid": "Guid(5023868979509581909, 6908695868018821785)",
+        "extraType": "Entity",
+        "name": "SANTA_GROUP",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "disableSelection": false,
+        "hiddenInHierarchy": false
+      },
+      {
+        "guid": {
+          "a": "f81f2215-892a-e6ba-2a3f-25a6caed2906",
+          "b": ""
+        },
+        "objGuid": "Guid(5136672542645274549, 14727085910901153978)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Transform",
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "1405882f-6b13-846f-0424-6eb2a65906d6",
+          "b": ""
+        },
+        "objGuid": "Guid(4884641878276798592, 9913142168733417390)",
+        "extraType": "ScreenTransform",
+        "name": "Screen Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "ScreenTransform",
+        "horizontalConstraint": 2,
+        "verticalConstraint": 2,
+        "linkageScale": 0,
+        "linkageSize": 0,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "2f1a793d-2075-280f-db24-1c4e22932fd3",
+          "b": ""
+        },
+        "objGuid": "Guid(5510776480677723109, 11497618332851880071)",
+        "extraType": "ScreenTransform",
+        "name": "Screen Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "ScreenTransform",
+        "horizontalConstraint": 2,
+        "verticalConstraint": 2,
+        "linkageScale": 0,
+        "linkageSize": 0,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "070f2ac8-e85a-1feb-5cb9-19294c9288a6",
+          "b": ""
+        },
+        "objGuid": "Guid(5433792583721431516, 10399809834551106728)",
+        "extraType": "FaceBindingV2JS",
+        "name": "Face Binding",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "JSScriptComponent",
+        "enableCustomInputTexture": false,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0"
+      },
+      {
+        "guid": {
+          "a": "aa6b2731-c543-0840-f105-290ce990fc3d",
+          "b": ""
+        },
+        "objGuid": "Guid(5277927818288356139, 16280088162603564975)",
+        "extraType": "Entity",
+        "name": "santa [Converted]-01",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "disableSelection": false,
+        "hiddenInHierarchy": false
+      },
+      {
+        "guid": {
+          "a": "65735b4b-e1e0-d52e-34cd-7b56d6135b56",
+          "b": ""
+        },
+        "objGuid": "Guid(5089704004610292615, 14601187547960186768)",
+        "extraType": "Image",
+        "name": "Image",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Image",
+        "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+        "segBlendMode": "Normal_v2",
+        "segRadius": 0.5,
+        "segSoftness": 0.5,
+        "blendMode": "Normal",
+        "drawMode": "Normal",
+        "filledType": 0,
+        "startPoint": 0,
+        "filledRange": 1,
+        "ellipseX": 1,
+        "ellipseY": 1,
+        "alphaNOPM": true,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "f4893189-e4c4-008e-d595-25ecdda2b74a",
+          "b": ""
+        },
+        "objGuid": "Guid(5560716198219651567, 15429427006835909047)",
+        "extraType": "Entity",
+        "name": "santa [Converted]-02",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "disableSelection": false,
+        "hiddenInHierarchy": false
+      },
+      {
+        "guid": {
+          "a": "00ca0acf-0389-6ab8-ec57-04bb26e1dec7",
+          "b": ""
+        },
+        "objGuid": "Guid(5760825938115044147, 4314121949828385456)",
+        "extraType": "Image",
+        "name": "Image",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Image",
+        "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+        "segBlendMode": "Normal_v2",
+        "segRadius": 0.5,
+        "segSoftness": 0.5,
+        "blendMode": "Normal",
+        "drawMode": "Normal",
+        "filledType": 0,
+        "startPoint": 0,
+        "filledRange": 1,
+        "ellipseX": 1,
+        "ellipseY": 1,
+        "alphaNOPM": true,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      }
+    ],
+    "effectNodeType": 5,
+    "dependencyData": []
+  }
+]

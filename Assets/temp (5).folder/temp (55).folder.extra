@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "7cfc0bf8-4e92-4dbd-f25f-5f25be8d7e5b",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "temp (55).folder",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

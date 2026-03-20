@@ -1,0 +1,150 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 4836739012213949554, b: 8104873179859402369}
+entities:
+  - __class: Entity
+    name: !<str> SANTA_GROUP
+    guid: {a: 5023868979509581909, b: 6908695868018821785}
+    selfvisible: true
+    components:
+      - {localId: 44}
+      - __class: JSScriptComponent
+        name: !<str> ""
+        guid: {a: 5433792583721431516, b: 10399809834551106728}
+        enabled: true
+        path: !<str> js/FaceBindingV2.js
+        properties:
+          __class: Map
+          algNode: !<str> facefitting_3d_0
+          algType: 1
+          anchorIdx: 0
+          customAnchorOffset: {x: 0, y: 0, z: 0}
+          enableCustomInputTexture: false
+          extraType: !<str> FaceBindingV2JS
+          faceIdx: 0
+          graphName: !<str> AlSubGraph_Thu06Nov2025052340GMT276lb7h
+          jsAlgorithmSubgraph: !<str> "{\"nodes\":[{\"name\":\"blit_0\",\"type\":\"texture_blit\",\"config\":{\"size\":{\"width\":360,\"height\":640},\"keyMaps\":{}},\"enable\":true},{\"name\":\"face_0\",\"type\":\"face\",\"config\":{\"keyMaps\":{\"intParam\":{\"face_detect_ability\":256}}},\"enable\":true},{\"name\":\"facefitting_3d_0\",\"type\":\"facefitting_3d\",\"config\":{\"keyMaps\":{\"stringParam\":{\"model_name\":\"facecapture_3d\"}}},\"enable\":true}],\"links\":[{\"fromNode\":\"blit_0\",\"fromIndex\":0,\"toNode\":\"face_0\",\"toIndex\":0},{\"fromNode\":\"blit_0\",\"fromIndex\":0,\"toNode\":\"facefitting_3d_0\",\"toIndex\":0},{\"fromNode\":\"face_0\",\"fromIndex\":0,\"toNode\":\"facefitting_3d_0\",\"toIndex\":2}],\"type\":\"Default\",\"mode\":2,\"version\":\"1.0\"}"
+          physicalFovy: true
+    layer: 0
+  - __class: Entity
+    name: !<str> santa [Converted]-01
+    guid: {a: 5277927818288356139, b: 16280088162603564975}
+    selfvisible: true
+    components:
+      - {localId: 45}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5089704004610292615, b: 14601187547960186768}
+        enabled: true
+        sortingOrder: 2
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: ecc47d5f-121c-3a7d-9117-3d10078318f8--ecc47d5f-121c-3a7d-9117-3d10078318f8.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+    layer: 0
+  - __class: Entity
+    name: !<str> santa [Converted]-02
+    guid: {a: 5560716198219651567, b: 15429427006835909047}
+    selfvisible: true
+    components:
+      - {localId: 46}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5760825938115044147, b: 4314121949828385456}
+        enabled: true
+        sortingOrder: 3
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: 1abfefc6-96cf-f84f-1620-0bbfc5ef0530--1abfefc6-96cf-f84f-1620-0bbfc5ef0530.png}
+        opacity: 1
+        color: {r: 1, g: 1, b: 1, a: 1}
+        size: {x: 10, y: 10}
+        pivot: {x: 0.5, y: 0.5}
+        flipX: false
+        flipY: false
+        stretchMode:
+          __class: ImageStretchMode
+          value: Fit
+        imageMaterialProperties:
+          __class: Map
+          _ellipseX: 1
+          _ellipseY: 1
+          _filledRange: 1
+          _filledType: 0
+          _startPoint: 0
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !Transform &44
+name: !<str> ""
+guid: {a: 5136672542645274549, b: 14727085910901153978}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 45}
+  - {localId: 46}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !ScreenTransform &45
+name: !<str> ""
+guid: {a: 4884641878276798592, b: 9913142168733417390}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 44}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 0}
+sizeDelta: {x: 720, y: 1280}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &46
+name: !<str> ""
+guid: {a: 5510776480677723109, b: 11497618332851880071}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 44}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 0}
+sizeDelta: {x: 720, y: 1280}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false

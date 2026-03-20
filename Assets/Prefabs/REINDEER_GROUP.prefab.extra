@@ -1,0 +1,219 @@
+[
+  {
+    "guid": {
+      "a": "430b2121-cd61-8ef0-4e8e-2d9cc60d45a0",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "REINDEER_GROUP",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "1.0.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Prefab",
+    "relatedResourceGuids": [
+      "a79f3243-bb43-c209-a707-92e996796bd9",
+      "052a8004-c9a7-25a7-e5cc-f0958afc66fe"
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "f23e67a4-090f-3bc2-3f83-161d27a8eced",
+          "b": ""
+        },
+        "objGuid": "Guid(5302405815035655410, 4631148912185774224)",
+        "extraType": "Entity",
+        "name": "REINDEER_GROUP",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "disableSelection": false,
+        "hiddenInHierarchy": false
+      },
+      {
+        "guid": {
+          "a": "7f690b28-6bb7-63cb-3218-6c2c711d717e",
+          "b": ""
+        },
+        "objGuid": "Guid(5067310914565470646, 5263257733281929906)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Transform",
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "a912e16b-5dc2-b126-f421-2e44d75dd1a4",
+          "b": ""
+        },
+        "objGuid": "Guid(5558594560906899735, 1891009617072802199)",
+        "extraType": "ScreenTransform",
+        "name": "Screen Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "ScreenTransform",
+        "horizontalConstraint": 2,
+        "verticalConstraint": 2,
+        "linkageScale": 0,
+        "linkageSize": 0,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "ec94d9ba-ffc7-8804-02bd-c75ab595a583",
+          "b": ""
+        },
+        "objGuid": "Guid(5254864776882201540, 2383132589386075048)",
+        "extraType": "ScreenTransform",
+        "name": "Screen Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "ScreenTransform",
+        "horizontalConstraint": 2,
+        "verticalConstraint": 2,
+        "linkageScale": 0,
+        "linkageSize": 0,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "19b52e3f-f1ce-cf8b-7470-82caa4fb7abe",
+          "b": ""
+        },
+        "objGuid": "Guid(4809482703800783524, 5460414111321923974)",
+        "extraType": "FaceBindingV2JS",
+        "name": "Face Binding",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "JSScriptComponent",
+        "enableCustomInputTexture": false,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0"
+      },
+      {
+        "guid": {
+          "a": "e9c8f98d-a80b-e7d7-9ed0-4725f31056f4",
+          "b": ""
+        },
+        "objGuid": "Guid(5365347251873731347, 7729366371927928458)",
+        "extraType": "Entity",
+        "name": "phụ kiện noel-02",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "disableSelection": false,
+        "hiddenInHierarchy": false
+      },
+      {
+        "guid": {
+          "a": "830d057f-60db-f818-2cff-e47ecda8485f",
+          "b": ""
+        },
+        "objGuid": "Guid(5391784781845632599, 5766903333279064205)",
+        "extraType": "Image",
+        "name": "Image",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Image",
+        "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+        "segBlendMode": "Normal_v2",
+        "segRadius": 0.5,
+        "segSoftness": 0.5,
+        "blendMode": "Normal",
+        "drawMode": "Normal",
+        "filledType": 0,
+        "startPoint": 0,
+        "filledRange": 1,
+        "ellipseX": 1,
+        "ellipseY": 1,
+        "alphaNOPM": true,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      },
+      {
+        "guid": {
+          "a": "26c858a7-c0a8-f2d7-a595-602bca4f4c8d",
+          "b": ""
+        },
+        "objGuid": "Guid(5336762390097869004, 9345882162644701613)",
+        "extraType": "Entity",
+        "name": "phụ kiện noel-05",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "disableSelection": false,
+        "hiddenInHierarchy": false
+      },
+      {
+        "guid": {
+          "a": "f88a9896-54ce-9c14-e6d7-9e1c21965e5c",
+          "b": ""
+        },
+        "objGuid": "Guid(5368331378881341863, 17191271517246319280)",
+        "extraType": "Image",
+        "name": "Image",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Image",
+        "sharedMaterial": "00000000-0000-0000-0000-000000000132",
+        "segBlendMode": "Normal_v2",
+        "segRadius": 0.5,
+        "segSoftness": 0.5,
+        "blendMode": "Normal",
+        "drawMode": "Normal",
+        "filledType": 0,
+        "startPoint": 0,
+        "filledRange": 1,
+        "ellipseX": 1,
+        "ellipseY": 1,
+        "alphaNOPM": true,
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0"
+      }
+    ],
+    "effectNodeType": 5,
+    "dependencyData": []
+  }
+]

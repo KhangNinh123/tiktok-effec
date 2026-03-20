@@ -1,0 +1,28 @@
+[
+  {
+    "guid": {
+      "a": "f854607b-25e7-cfc9-3bae-a63801552fd8",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "phụ kiện noel-03",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false,
+    "rttiType": "Texture",
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "compressionType": 0,
+    "quality": 0,
+    "maxResolution": 512,
+    "resourceFilePath": "C:\\Users\\ninht\\Downloads\\filter\\phụ kiện noel-03.png"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "df9a9a72-a051-7360-661f-a143d3d24a36",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Prefabs (1)",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]

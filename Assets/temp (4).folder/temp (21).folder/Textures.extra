@@ -1,0 +1,15 @@
+[
+  {
+    "guid": {
+      "a": "0d2eb948-2fb9-34f7-07df-289b248b5add",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Textures",
+    "expandInPanel": false,
+    "objGuid": "",
+    "version": "0.1.0",
+    "isVisibleInInspector": true,
+    "hideInPanel": false
+  }
+]
